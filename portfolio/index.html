@@ -49,7 +49,7 @@
                         <div class="nav-links" id="nav-menu">
             <a href="#top" class="nav-link" data-i18n="nav.home">Home</a>
             <a href="pages/all-work.html" class="nav-link" data-i18n="nav.projects">Projects</a>
-            <a href="pages/services.html" class="nav-link" data-i18n="nav.freelance">Services</a>
+            <a href="../services.html" class="nav-link" data-i18n="nav.freelance">Services</a>
             <a href="../index.html" class="nav-link" data-i18n="nav.studio">LevelWeb Studio</a>
             <button class="lang-toggle" type="button" data-lang-toggle>EN</button>
         </div>
@@ -86,7 +86,7 @@
                             <a href="https://github.com/HugoFlandrin" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="home.cta.github">GitHub</a>
                             <a href="https://www.linkedin.com/in/hugo-flandrin-104476294/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="home.cta.linkedin">LinkedIn</a>
                             <a href="https://hugoflandrin.itch.io/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="home.cta.itch">Itch.io</a>
-                            <a href="pages/services.html" class="btn btn-outline" data-i18n="home.cta.freelance">My freelance activity</a>
+                            <a href="../services.html" class="btn btn-outline" data-i18n="home.cta.freelance">My freelance activity</a>
                         </div>
                     </div>
                     <div class="hero-visual">
@@ -160,7 +160,7 @@
                             <span class="experience-type" data-i18n="home.exp1.type">Freelance</span>
                             <span class="experience-period" data-i18n="home.exp1.period">2025 - Present</span>
                         </div>
-                        <h3><a href="pages/services.html" data-i18n="home.exp1.role">Web & Game Development - Freelance</a></h3>
+                        <h3><a href="../services.html" data-i18n="home.exp1.role">Web & Game Development - Freelance</a></h3>
                         <p class="experience-tech">HTML · CSS · JS · Go · ASP.NET Core · C# · Git</p>
                         <ul>
                             <li data-i18n="home.exp1.item1">Ongoing front-end, back-end & SQL maintenance on a client's production website</li>
@@ -210,7 +210,7 @@
                                 <span class="project-card-enter" data-i18n="home.card.enter">▶ SEE</span>
                             </div>
                             <div class="project-title">
-                                <span class="project-tag" data-i18n="home.card.engine.tag">Engine</span>
+                                <span class="project-tag" data-i18n="home.card.engine.tag">2D Engine</span>
                                 <h3>2D Game Engine</h3>
                                 <p class="project-card-summary" data-i18n="home.card.engine.summary">C++ · SFML · Box2D · modular architecture</p>
                             </div>
@@ -220,12 +220,16 @@
                         <a href="pages/escape.html" class="project-card-link">
                             <div class="project-image">
                                 <img src="static/img/Escape.jpg" alt="Escape">
+                                <span class="project-platform" data-i18n="home.card.platform.unreal">Unreal Engine 5</span>
                                 <span class="project-card-enter" data-i18n="home.card.enter">▶ SEE</span>
                             </div>
                             <div class="project-title">
-                                <span class="project-tag" data-i18n="home.card.escape.tag">Gameplay · UE5</span>
+                                <div class="project-meta">
+                                    <span class="project-tag" data-i18n="home.card.escape.tag">Thriller FPS</span>
+                                    <span class="project-platforms">PC</span>
+                                </div>
                                 <h3>Escape</h3>
-                                <p class="project-card-summary" data-i18n="home.card.escape.summary">First-person thriller · puzzles · atmosphere</p>
+                                <p class="project-card-summary" data-i18n="home.card.escape.summary">First-person · puzzles · atmosphere</p>
                             </div>
                         </a>
                     </article>
@@ -236,7 +240,7 @@
                                 <span class="project-card-enter" data-i18n="home.card.enter">▶ SEE</span>
                             </div>
                             <div class="project-title">
-                                <span class="project-tag" data-i18n="home.card.engine3d.tag">Engine · 3D</span>
+                                <span class="project-tag" data-i18n="home.card.engine3d.tag">3D Engine</span>
                                 <h3>3D Game Engine</h3>
                                 <p class="project-card-summary" data-i18n="home.card.engine3d.summary">C++ · OpenGL · lighting · model loading</p>
                             </div>
@@ -245,11 +249,15 @@
                     <article class="project-card" style="--accent:#fdba74">
                         <a href="pages/last-wing.html" class="project-card-link">
                             <div class="project-image">
-                                <img src="static/img/LastWingCoop.png" alt="Last Wing">
+                                <img src="static/img/LastWingCard.png" alt="Last Wing">
+                                <span class="project-platform" data-i18n="home.card.platform.custom">Custom C++ engine</span>
                                 <span class="project-card-enter" data-i18n="home.card.enter">▶ SEE</span>
                             </div>
                             <div class="project-title">
-                                <span class="project-tag" data-i18n="home.card.shmup.tag">Gameplay · C++ · Web port</span>
+                                <div class="project-meta">
+                                    <span class="project-tag" data-i18n="home.card.shmup.tag">Shoot'em up</span>
+                                    <span class="project-platforms">Android · PC · Web</span>
+                                </div>
                                 <h3>Last Wing</h3>
                                 <p class="project-card-summary" data-i18n="home.card.shmup.summary">2-player co-op · infinite survival mode</p>
                             </div>
@@ -262,9 +270,9 @@
                                 <span class="project-card-enter" data-i18n="home.card.enter">▶ SEE</span>
                             </div>
                             <div class="project-title">
-                                <span class="project-tag" data-i18n="home.card.gametalk.tag">Full-stack · Go</span>
+                                <span class="project-tag" data-i18n="home.card.gametalk.tag">Full-stack web</span>
                                 <h3>Gametalk</h3>
-                                <p class="project-card-summary" data-i18n="home.card.gametalk.summary">API + server · forum systems</p>
+                                <p class="project-card-summary" data-i18n="home.card.gametalk.summary">Go · REST API · forum systems</p>
                             </div>
                         </a>
                     </article>
@@ -272,12 +280,16 @@
                         <a href="pages/lifeawake.html" class="project-card-link">
                             <div class="project-image">
                                 <img src="static/img/LifeAwakeLevelDemo.jpg" alt="Life Awake">
+                                <span class="project-platform" data-i18n="home.card.platform.unreal">Unreal Engine 5</span>
                                 <span class="project-card-enter" data-i18n="home.card.enter">▶ SEE</span>
                             </div>
                             <div class="project-title">
-                                <span class="project-tag" data-i18n="home.card.lifeawake.tag">Puzzle · UE5</span>
+                                <div class="project-meta">
+                                    <span class="project-tag" data-i18n="home.card.lifeawake.tag">3D puzzle</span>
+                                    <span class="project-platforms">PC</span>
+                                </div>
                                 <h3>Life Awake</h3>
-                                <p class="project-card-summary" data-i18n="home.card.lifeawake.summary">3D puzzle-adventure · portals &amp; puzzles</p>
+                                <p class="project-card-summary" data-i18n="home.card.lifeawake.summary">Adventure · portals &amp; puzzles</p>
                             </div>
                         </a>
                     </article>

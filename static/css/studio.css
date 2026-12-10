@@ -89,9 +89,9 @@ input:not([type]), textarea {
 
 .container {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 16px;
 }
 
 /* Header */
@@ -172,6 +172,9 @@ input:not([type]), textarea {
 
 /* Same look as the portfolio's .btn-primary (blue gradient, white text). */
 .play-project-button {
+    /* A <button> uses line-height: normal; the <a> and <span> versions would
+       inherit the page's 1.6 and come out 5px taller. */
+    line-height: normal;
     background: linear-gradient(90deg, rgba(77, 163, 255, 0.95), rgba(77, 163, 255, 0.75));
     box-shadow: 0 10px 30px rgba(77, 163, 255, 0.25);
 }
@@ -364,7 +367,7 @@ input:not([type]), textarea {
 
 .platform-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
 }
 
@@ -394,16 +397,19 @@ input:not([type]), textarea {
     flex: 1;
 }
 
-.platform-card .platform-status {
-    margin-top: 8px;
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--muted);
-}
-
 .platform-card .play-project-button {
     margin-top: 8px;
     align-self: flex-start;
+}
+
+/* The Android card's button is the same as the others but has nothing to
+   open yet: no hand cursor, no hover lift. */
+.platform-card .play-project-button--static {
+    cursor: default;
+}
+
+.platform-card .play-project-button--static:hover {
+    transform: none;
 }
 
 /* Text pages */
@@ -607,13 +613,14 @@ input:not([type]), textarea {
         gap: 32px;
     }
 
+    .platform-grid {
+        grid-template-columns: 1fr;
+    }
+
     .hero-art {
         margin: 0 auto;
         max-width: 320px;
         order: -1;
     }
 
-    .platform-grid {
-        grid-template-columns: 1fr;
-    }
 }

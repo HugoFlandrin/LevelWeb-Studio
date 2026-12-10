@@ -6,6 +6,7 @@
     en: {
       "nav.lang": "FR",
       "nav.about": "About",
+      "nav.services": "Services",
       "nav.menuToggle": "Open navigation menu",
       "studio.tagline": "Indie game studio",
       "hero.eyebrow": "Our first game",
@@ -19,8 +20,8 @@
       "platforms.web.cta": "Play now",
       "platforms.pc.name": "PC",
       "platforms.pc.price": "€2.99",
+      "platforms.pc.cta": "View on itch.io",
       "platforms.pc.body": "Full version on itch.io.",
-      "platforms.pc.cta": "Coming soon",
       "platforms.android.name": "Android",
       "platforms.android.price": "Free, with ads",
       "platforms.android.body": "Full version for Android phones and tablets.",
@@ -40,6 +41,32 @@
       "footer.terms": "Terms of use",
       "footer.legal": "Legal notice",
       "footer.dev": "Developed by Hugo Flandrin",
+      "services.meta.title": "Services - LevelWeb Studio",
+      "services.title": "Freelance services",
+      "services.subtitle":
+        "I take on freelance missions in web and video game development, from modern web applications to gameplay systems and technical prototypes, with a focus on useful, maintainable results.",
+      "services.what.title": "What I can help with",
+      "services.what.item1": "Web development (front-end & back-end)",
+      "services.what.item2": "Video game development (gameplay / tools / prototypes)",
+      "services.what.item3": "Improving and maintaining existing projects",
+      "services.profile.title": "My approach",
+      "services.profile.body":
+        "Developer equally comfortable with web, gameplay, and engine work, I build web and game projects, from improving existing products to creating new features and prototypes. I bring a practical, rigorous approach and stay open to discussing collaborations that need these skills.",
+      "services.experience.title": "Past freelance missions",
+      "services.exp1.title": "Ongoing website maintenance - front-end, back-end & SQL",
+      "services.exp1.body":
+        "First freelance mission: maintaining a client's production website, handling front-end, back-end, and SQL changes whenever new features or fixes were requested.",
+      "services.exp2.title": "Full website rebuild - ASP.NET Core",
+      "services.exp2.body":
+        "The same client then brought me on to fully rebuild the site on a more modern stack (ASP.NET Core), replacing the legacy implementation (this rebuild was ultimately completed as an internship).",
+      "services.rates.title": "Rates",
+      "services.rates.body":
+        "Negotiable depending on scope, timeline, and project constraints.",
+      "services.cta.title": "Let’s talk",
+      "services.cta.body":
+        "I genuinely enjoy discovering new projects and turning good ideas into concrete results. If you have a project in mind (new build, improvements, bug fixes, or a prototype), send me a message - I’d be happy to hear about it and find the best way to collaborate.",
+      "services.cta.contactLink": "Go to contact",
+      "services.projectsLink": "See my past projects",
       "privacy.meta.title": "Privacy policy - LevelWeb Studio",
       "privacy.title": "Last Wing – Privacy policy",
       "privacy.date": "Last updated: November 4, 2026",
@@ -144,6 +171,7 @@
     fr: {
       "nav.lang": "EN",
       "nav.about": "À propos",
+      "nav.services": "Services",
       "nav.menuToggle": "Ouvrir le menu de navigation",
       "studio.tagline": "Studio de jeux vidéo indépendant",
       "hero.eyebrow": "Notre premier jeu",
@@ -157,8 +185,8 @@
       "platforms.web.cta": "Jouer maintenant",
       "platforms.pc.name": "PC",
       "platforms.pc.price": "2,99 €",
+      "platforms.pc.cta": "Voir sur itch.io",
       "platforms.pc.body": "Version complète sur itch.io.",
-      "platforms.pc.cta": "Bientôt disponible",
       "platforms.android.name": "Android",
       "platforms.android.price": "Gratuit, avec publicités",
       "platforms.android.body": "Version complète pour téléphone et tablette Android.",
@@ -178,6 +206,33 @@
       "footer.terms": "Conditions d'utilisation",
       "footer.legal": "Mentions légales",
       "footer.dev": "Développé par Hugo Flandrin",
+      "services.meta.title": "Services - LevelWeb Studio",
+      "services.title": "Services freelance",
+      "services.subtitle":
+        "J'interviens en freelance sur des missions de développement web et de jeux vidéo, des applications web modernes aux systèmes de gameplay et prototypes techniques, avec une attention portée à l'utilité et à la maintenabilité.",
+      "services.what.title": "Ce que je peux faire",
+      "services.what.item1": "Développement web (front-end & back-end)",
+      "services.what.item2":
+        "Développement de jeux vidéo (gameplay / outils / prototypes)",
+      "services.what.item3": "Amélioration et maintenance de projets existants",
+      "services.profile.title": "Mon approche",
+      "services.profile.body":
+        "Développeur aussi à l'aise en web qu'en gameplay et engine, je travaille sur des projets web et jeu vidéo, de l'amélioration de produits existants à la création de fonctionnalités et de prototypes. J'adopte une approche concrète et rigoureuse, et je reste ouvert aux discussions pour construire une collaboration adaptée.",
+      "services.experience.title": "Missions freelance passées",
+      "services.exp1.title": "Maintenance de site - front-end, back-end & SQL",
+      "services.exp1.body":
+        "Première mission freelance : maintenance du site en production d'un client, avec des modifications front-end, back-end et SQL à chaque nouvelle demande de fonctionnalité ou correctif.",
+      "services.exp2.title": "Refonte complète du site - ASP.NET Core",
+      "services.exp2.body":
+        "Le même client m'a ensuite confié une refonte complète du site sur une stack plus moderne (ASP.NET Core), en remplacement de l'implémentation existante (cette refonte a finalement été réalisée sous la forme d'un stage).",
+      "services.rates.title": "Rémunération",
+      "services.rates.body":
+        "Négociable selon le périmètre, les délais et les contraintes du projet.",
+      "services.cta.title": "Discutons",
+      "services.cta.body":
+        "J'aime vraiment découvrir de nouveaux projets et transformer de bonnes idées en résultats concrets. Si vous avez un projet en tête (création, améliorations, corrections de bugs ou prototype), envoyez-moi un message : je serai heureux d'en discuter avec vous et de trouver la meilleure façon de collaborer.",
+      "services.cta.contactLink": "Aller au contact",
+      "services.projectsLink": "Voir mes projets passés",
       "privacy.meta.title": "Politique de confidentialité - LevelWeb Studio",
       "privacy.title": "Last Wing – Politique de confidentialité",
       "privacy.date": "Dernière mise à jour : 4 novembre 2026",

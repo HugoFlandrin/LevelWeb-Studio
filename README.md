@@ -33,6 +33,7 @@ Le portfolio est aussi un projet à part entière : il sert de démonstration co
 ```
 ├── index.html                   # Entreprise : vitrine de Last Wing
 ├── about.html                   # Entreprise : à propos du studio
+├── services.html                # Entreprise : services freelance (lié depuis le menu et le portfolio)
 ├── mentions-legales.html        # Entreprise : mentions légales
 ├── last-wing/privacy/           # Politique de confidentialité de Last Wing (/last-wing/privacy)
 ├── static/                      # Ressources de l'entreprise
@@ -46,7 +47,6 @@ Le portfolio est aussi un projet à part entière : il sert de démonstration co
 │   ├── styles.css
 │   ├── pages/                   # Une page par projet, prototype ou section
 │   │   ├── all-work.html        # Vue d'ensemble de tous les projets
-│   │   ├── services.html        # Mes services freelance
 │   │   ├── last-wing.html       # Détail technique de Last Wing
 │   │   ├── 2d-game-engine.html  # Le moteur 2D et sa démo
 │   │   └── ...                  # Escape, Life Awake, NightLife, 3D Game Engine, etc.
