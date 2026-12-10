@@ -39,7 +39,34 @@ body[data-theme="gametalk"] {
     --card-bg: #151529;
     --text-color: #ffffff;
     --secondary-text: rgba(255, 255, 255, 0.72);
-    --primary-color: #a78bfa;
+    --primary-color: #f0463c;
+}
+
+body[data-theme="elecjobs"] {
+    /* Coral accent from the ElecJobs logo, set against a deep navy so the
+       background does not blend into the accent. */
+    --bg-color: #0d1b2f;
+    --card-bg: #162840;
+    --text-color: #ffffff;
+    --secondary-text: rgba(255, 255, 255, 0.72);
+    --primary-color: #ee7154;
+}
+
+body[data-theme="taisaku"] {
+    /* Grey-green foliage, after the trees and mossy rocks of the game.
+       Desaturated enough to stay clearly apart from the turquoise accent. */
+    --bg-color: #2c372d;
+    --card-bg: #394639;
+    --text-color: #ffffff;
+    --secondary-text: rgba(255, 255, 255, 0.76);
+    --primary-color: #5eead4;
+}
+
+/* The navbar takes --card-bg: keep it a deeper foliage tone so it reads as
+   a bar rather than a card. */
+body[data-theme="taisaku"] .navbar,
+body[data-theme="taisaku"] .navbar.scrolled {
+    background-color: #202a22;
 }
 
 body[data-theme="nightlife"] {

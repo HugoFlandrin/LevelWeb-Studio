@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElecJobs - Hugo Flandrin</title>
+    <meta name="description" content="Freelance work on the ElecJobs web platform: CSS fixes, database changes and a full rebuild from ASP.NET to ASP.NET Core.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hugoflandrin.github.io/LevelWeb-Studio/portfolio/pages/elecjobs.html">
+    <meta property="og:title" content="ElecJobs - Hugo Flandrin">
+    <meta property="og:description" content="Freelance work on the ElecJobs web platform: CSS fixes, database changes and a full rebuild from ASP.NET to ASP.NET Core.">
+    <meta property="og:image" content="https://hugoflandrin.github.io/LevelWeb-Studio/portfolio/static/img/ElecJobs.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ElecJobs - Hugo Flandrin">
+    <meta name="twitter:description" content="Freelance work on the ElecJobs web platform: CSS fixes, database changes and a full rebuild from ASP.NET to ASP.NET Core.">
+    <meta name="twitter:image" content="https://hugoflandrin.github.io/LevelWeb-Studio/portfolio/static/img/ElecJobs.png">
+    <link rel="icon" type="image/png" href="../static/img/Logo.png">
+    <link rel="stylesheet" href="../static/css/project.css">
+    <link rel="stylesheet" href="../static/css/navbar.css">
+    <link rel="stylesheet" href="../static/css/game-ui.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body data-theme="elecjobs">
+
+<nav class="navbar">
+    <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" data-i18n-aria-label="nav.menuToggle" data-nav-toggle>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+    </button>
+            <div class="nav-links" id="nav-menu">
+            <a href="../index.html" class="nav-link" data-i18n="nav.home">Home</a>
+            <a href="all-work.html" class="nav-link" data-i18n="nav.projects">Projects</a>
+            <a href="../../services.html" class="nav-link" data-i18n="nav.freelance">Services</a>
+            <a href="../../index.html" class="nav-link" data-i18n="nav.studio">LevelWeb Studio</a>
+            <button class="lang-toggle" type="button" data-lang-toggle>EN</button>
+        </div>
+</nav>
+
+<div class="project-container section-reveal">
+    <div class="project-left">
+        <h1>ElecJobs</h1>
+
+        <p class="subtitle" data-i18n="project.elecjobs.subtitle">
+            A web platform I worked on as a freelance developer: CSS fixes, database changes and a full rebuild from ASP.NET to ASP.NET Core.
+        </p>
+
+        <p data-i18n="project.elecjobs.description">
+            ElecJobs is a web platform on which I worked as a freelance developer. I first maintained the existing ASP.NET site (styling fixes and database changes), then rebuilt it entirely on ASP.NET Core, back office included.
+        </p>
+
+        <div class="tech-badges-row">
+            <span class="tech-badge">ASP.NET</span>
+            <span class="tech-badge">ASP.NET Core</span>
+            <span class="tech-badge">SQL</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">Freelance</span>
+        </div>
+
+        <h2 data-i18n="project.elecjobs.missions">My freelance missions</h2>
+        <ul>
+            <li data-i18n="project.elecjobs.mission1">CSS corrections: fixing and improving the styling of the existing site.</li>
+            <li data-i18n="project.elecjobs.mission2">Database changes: SQL modifications to support requested features and fixes.</li>
+            <li data-i18n="project.elecjobs.mission3">Full rebuild: migration of the whole site from ASP.NET to ASP.NET Core, back office included.</li>
+        </ul>
+
+        <h2 data-i18n="project.technologies">Technologies used</h2>
+        <ul>
+            <li>ASP.NET / ASP.NET Core</li>
+            <li>SQL</li>
+            <li>CSS</li>
+        </ul>
+    </div>
+
+    <div class="project-right">
+        <div class="media-images">
+            <figure class="media-item">
+                <img src="../static/img/ElecJobsMainPage.png" alt="ElecJobs home page screenshot">
+            </figure>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-links">
+            <a href="../static/resume/Hugo_Flandrin_Resume.pdf" target="_blank" rel="noopener noreferrer" data-i18n="home.cta.resume">Resume</a>
+            <a href="https://github.com/HugoFlandrin" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/hugo-flandrin-104476294/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://hugoflandrin.itch.io/" target="_blank" rel="noopener noreferrer">Itch.io</a>
+        </div>
+        <p class="footer-meta">
+            <span data-i18n="home.footer.version">Portfolio v1.6</span>
+            ·
+            <span data-i18n="home.footer.updated">Updated November 2026</span>
+        </p>
+    </div>
+</footer>
+
+<div id="image-modal" aria-hidden="true">
+    <img id="modal-img" alt="Expanded screenshot">
+</div>
+
+<script src="../static/js/i18n.js"></script>
+<script src="../static/js/section-reveal.js"></script>
+<script src="../static/js/navbar.js"></script>
+<script src="../static/js/project.js"></script>
+<script data-goatcounter="https://levelweb-studio.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script src="../static/js/game-ui.js"></script>
+
+</body>
+</html>

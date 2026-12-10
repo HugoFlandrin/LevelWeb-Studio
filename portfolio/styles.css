@@ -628,6 +628,14 @@ a {
     overflow: hidden;
 }
 
+.project-image--logo {
+    background: #000;
+}
+
+.project-image.project-image--logo img {
+    object-fit: contain;
+}
+
 .project-image img {
     width: 100%;
     height: 100%;

@@ -106,6 +106,10 @@
       "home.card.platypus.summary": "48h game jam",
       "home.card.gametalk.tag": "Full-stack web",
       "home.card.gametalk.summary": "Go · REST API · forum systems",
+      "home.card.elecjobs.tag": "Web platform · Freelance",
+      "home.card.elecjobs.summary": "ASP.NET Core · SQL · CSS",
+      "home.card.taisaku.tag": "Action-adventure",
+      "home.card.taisaku.summary": "Third-person · Yōkai · cel-shading",
       "home.card.pokemon.tag": "Desktop app",
       "home.card.pokemon.summary": "WPF · MVVM · SQL Server",
       "home.footer.about":
@@ -211,6 +215,41 @@
       "project.gametalk.decision1": "Separate API binary for clearer deployment and testing",
       "project.gametalk.decision2": "Session/auth handled before topic mutations",
       "project.gametalk.decision3": "CORS configuration documented for local dev",
+
+      "project.elecjobs.subtitle":
+        "A web platform I worked on as a freelance developer: CSS fixes, database changes and a full rebuild from ASP.NET to ASP.NET Core.",
+      "project.elecjobs.description":
+        "ElecJobs is a web platform on which I worked as a freelance developer. I first maintained the existing ASP.NET site (styling fixes and database changes), then rebuilt it entirely on ASP.NET Core, back office included.",
+      "project.elecjobs.missions": "My freelance missions",
+      "project.elecjobs.mission1":
+        "CSS corrections: fixing and improving the styling of the existing site.",
+      "project.elecjobs.mission2":
+        "Database changes: SQL modifications to support requested features and fixes.",
+      "project.elecjobs.mission3":
+        "Full rebuild: migration of the whole site from ASP.NET to ASP.NET Core, back office included.",
+
+      "project.taisaku.subtitle":
+        "A stylized third-person action-adventure prototype built with Unreal Engine 5, set in a fantasy world inspired by Asia.",
+      "project.taisaku.description":
+        "You play a minor deity forgotten by the Celestial Kingdom, who has descended on the troubled island of Taisaku, now besieged by Yōkai. Combat, exploration and quests blend together as you try to make a name for yourself in the legends of this haunted island.",
+      "project.taisaku.art":
+        "With striking visuals inspired by games such as Genshin Impact and Zelda: Breath of the Wild, the project puts a strong emphasis on atmosphere and art direction. The result is a playable prototype designed to demonstrate the game's potential.",
+      "project.taisaku.features": "Main features",
+      "project.taisaku.feature1":
+        "Stylized third-person gameplay: explore a richly detailed island with a distinctive cel-shading look, from ancient shrines to corrupted forests and hidden paths.",
+      "project.taisaku.feature2":
+        "Action-oriented combat: fight mystical Yōkai by combining melee attacks and special powers, with fluid controls and animations to dodge, strike and survive.",
+      "project.taisaku.feature3":
+        "Quests and storytelling: talk to villagers, divine spirits and remnants of the past, and complete quests to uncover your forgotten identity.",
+      "project.taisaku.contextTitle": "Team and context",
+      "project.taisaku.context":
+        "Developed as a creative team project at Ynov Lyon by second-year students: a team of eight, made up of four developers (I was one of them) and four 3D artists. This is a non-commercial educational prototype and it is not publicly available.",
+      "project.taisaku.tech1": "Unreal Engine 5",
+      "project.taisaku.tech2": "Blueprint / C++",
+      "project.taisaku.built1": "Inventory system",
+      "project.taisaku.built2": "Weapon switching system",
+      "project.taisaku.built3": "Lanterns that light up",
+      "project.taisaku.built4": "Applying the skin to the character and its animations",
 
       "project.nightlife.subtitle":
         "A 3D first-person Unreal Engine 5 game made in 5 days (hackathon).",
@@ -583,6 +622,11 @@
       "home.card.platypus.summary": "Game jam de 48h",
       "home.card.gametalk.tag": "Full-stack web",
       "home.card.gametalk.summary": "Go · API REST · système de forum",
+      "home.card.elecjobs.tag": "Plateforme web · Freelance",
+      "home.card.elecjobs.summary": "ASP.NET Core · SQL · CSS",
+      "home.card.taisaku.tag": "Action-aventure",
+      "home.card.taisaku.summary":
+        "Troisième personne · Yōkai · cel-shading",
       "home.card.pokemon.tag": "Application de bureau",
       "home.card.pokemon.summary": "WPF · MVVM · SQL Server",
       "home.footer.about":
@@ -693,6 +737,41 @@
       "project.gametalk.decision1": "Binaire API distinct pour déploiement et tests plus clairs",
       "project.gametalk.decision2": "Auth/session avant les mutations de contenu",
       "project.gametalk.decision3": "Configuration CORS documentée pour le dev local",
+
+      "project.elecjobs.subtitle":
+        "Une plateforme web sur laquelle j'ai travaillé en freelance : corrections CSS, modifications de base de données et refonte complète d'ASP.NET vers ASP.NET Core.",
+      "project.elecjobs.description":
+        "ElecJobs est une plateforme web sur laquelle j'ai travaillé en tant que développeur freelance. J'ai d'abord assuré la maintenance du site ASP.NET existant (corrections de style et modifications de base de données), puis je l'ai entièrement refait sous ASP.NET Core, backoffice inclus.",
+      "project.elecjobs.missions": "Mes missions freelance",
+      "project.elecjobs.mission1":
+        "Corrections CSS : correction et amélioration du style du site existant.",
+      "project.elecjobs.mission2":
+        "Modifications de base de données : évolutions SQL pour supporter les fonctionnalités et correctifs demandés.",
+      "project.elecjobs.mission3":
+        "Refonte complète : migration de tout le site d'ASP.NET vers ASP.NET Core, backoffice inclus.",
+
+      "project.taisaku.subtitle":
+        "Un prototype d'action-aventure stylisé à la troisième personne, développé sous Unreal Engine 5, dans un monde fantastique inspiré de l'Asie.",
+      "project.taisaku.description":
+        "Vous incarnez une divinité mineure oubliée du Royaume Céleste, descendue sur l'île troublée de Taisaku, désormais assaillie par des Yōkai. Combat, exploration et quêtes se mêlent tandis que vous inscrivez votre nom dans les légendes de cette île hantée.",
+      "project.taisaku.art":
+        "Avec des visuels marquants inspirés de titres comme Genshin Impact et Zelda: Breath of the Wild, le projet met fortement l'accent sur l'atmosphère et la direction artistique. Le résultat est un prototype jouable, conçu pour démontrer le potentiel du jeu.",
+      "project.taisaku.features": "Fonctionnalités principales",
+      "project.taisaku.feature1":
+        "Gameplay stylisé à la troisième personne : explorez une île richement détaillée à l'esthétique cel-shading distinctive, des sanctuaires anciens aux forêts corrompues et chemins cachés.",
+      "project.taisaku.feature2":
+        "Combat orienté action : affrontez de mystiques Yōkai en combinant attaques au corps-à-corps et pouvoirs spéciaux, avec des contrôles et animations fluides pour esquiver, frapper et survivre.",
+      "project.taisaku.feature3":
+        "Quêtes et narration : interagissez avec des villageois, des esprits divins et des vestiges du passé, et accomplissez des quêtes pour découvrir votre identité oubliée.",
+      "project.taisaku.contextTitle": "Équipe et contexte",
+      "project.taisaku.context":
+        "Développé dans le cadre d'un projet d'équipe créatif à Ynov Lyon, par des étudiants de deuxième année : une équipe de huit personnes, composée de quatre développeurs (dont moi) et de quatre artistes 3D. C'est un prototype pédagogique non commercial, qui n'est pas disponible publiquement.",
+      "project.taisaku.tech1": "Unreal Engine 5",
+      "project.taisaku.tech2": "Blueprint / C++",
+      "project.taisaku.built1": "L'inventaire",
+      "project.taisaku.built2": "Le système de changement d'armes",
+      "project.taisaku.built3": "Les lanternes qui s'allument",
+      "project.taisaku.built4": "L'application du skin sur le personnage et sur les animations",
 
       "project.nightlife.subtitle":
         "Un jeu 3D à la première personne sous Unreal Engine 5 réalisé en 5 jours (hackathon).",
