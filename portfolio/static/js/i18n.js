@@ -87,7 +87,7 @@
       "home.card.engine3d.tag": "3D Engine",
       "home.card.engine3d.summary": "C++ · OpenGL · lighting · model loading",
       "home.card.shmup.tag": "Shoot'em up",
-      "home.card.shmup.summary": "Solo & 2-player co-op · infinite survival",
+      "home.card.shmup.summary": "3 game modes · 32 bosses · Android, PC & Web",
       "home.card.lifeawake.tag": "3D puzzle",
       "home.card.lifeawake.summary": "Adventure · portals & puzzles",
       "home.card.ue.minecraft.tag": "Prototype · Unreal Engine",
@@ -115,7 +115,7 @@
       "home.footer.about":
         "This portfolio highlights engineering decisions and system design - built as a lightweight static site (HTML/CSS/JS).",
       "home.footer.version": "Portfolio v1.6",
-      "home.footer.updated": "Updated November 2026",
+      "home.footer.updated": "Updated December 2026",
 
       "home.contact.title": "Contact",
       "home.contact.name": "Name",
@@ -336,37 +336,53 @@
       "project.engine.mobileCta": "Try Last Wing instead",
 
       "project.shmup.subtitle":
-        "A vertical shoot-em-up built on my custom C++ engine and shipped as a browser-playable web port - solo, or with a 2-player co-op mode.",
+        "A pixel-art arcade shoot'em up built on my custom C++ engine, released on Android, PC and in the browser from a single codebase.",
       "project.shmup.description":
-        "Last Wing started as a simple validation demo for the 2D engine's Box2D integration, but grew into a full game in its own right: local 2-player co-op, an infinite survival mode with an escalating difficulty curve, individual and global scoring, and a set of power-ups balanced through several rounds of playtesting. The whole game compiles to WebAssembly via Emscripten, so it runs directly in the browser - with distinct input handling for touch (mobile) and keyboard (desktop) from the same C++ codebase.",
+        "Last Wing started as a simple validation demo for the 2D engine's Box2D integration, then grew into a full game released on three platforms. It has three modes (Waves, Endless and Hardcore), 32 bosses that each fight differently, 11 power-ups, upgrades to pick after every wave and boss, and a ship collection with levels and rewards. The same C++ code runs on Android, Windows and, through WebAssembly, in the browser - the web version being a free, deliberately limited demo that keeps the 2-player co-op.",
       "project.shmup.tech.note":
-        "Every system had to work identically for one or two ships sharing the same scene, without assuming a single player: camera targeting, health UI, scoring, and pickups all read from whichever ship instance triggered them, not a fixed slot.",
+        "Every system had to work for one or two ships sharing the same scene, without assuming a single player: in co-op the life bar, pickups and boosts are shared, and enemy and boss HP (and the Hardcore spawn rate) scale up so two ships stay challenged.",
       "project.shmup.decision1":
-        "A dead teammate doesn't end a co-op run - ending it on the first death would punish the surviving player for their partner's mistake, especially in a mode built around long survival runs",
+        "In 2-player co-op, both ships share a single life bar and every boost either one catches, and they fly through each other: only enemies can hurt you. Enemies and bosses get tougher to match, so a second ship doesn't trivialize the game",
       "project.shmup.decision2":
         "Infinite mode's difficulty had to keep pace with power-up stacking, not just player skill - enemy HP and speed climb on a second, much slower ramp than the spawn-rate curve, specifically to counter what stacked power-ups make possible over a long run",
       "project.shmup.decision3":
         "Sound design leaned fully into 80s arcade cabinets - short, punchy chiptune-style cues over anything modern or cinematic, to match the pixel art instead of fighting it",
+      "project.shmup.decision4": "The web version is a free discovery build, on purpose: same game, but without the full progression (levels, ship collection, rewards), which stays on Android and PC",
       "project.shmup.workflow":
-        "Each new mechanic (co-op, scoring, pickups, power-ups) went through the same loop: implement → test in real conditions via a local server → rebalance from feedback. Several power-ups went through more than one rebalancing pass this way, tuned against actual play instead of just theory.",
+        "The browser version came out first, as a beta that testers played and commented on. Their feedback drove a long balancing pass (difficulty choice, readable power-ups, a sense of progression), and every new mechanic followed the same loop: implement → test in real conditions → rebalance from feedback.",
       "project.shmup.musicCredit":
         "All the music in the game comes from Clement Panchout and his <a href=\"https://clement-panchout.itch.io/yet-another-free-music-pack\" target=\"_blank\" rel=\"noopener noreferrer\">Yet Another Free Music Pack</a>.",
       "project.shmup.challengeHighlight":
-        "Getting a fast, physics-driven C++ game to run smoothly in a browser, and to stay fair from a 90-second run to a twenty-minute one.",
+        "Getting a fast, physics-driven C++ game to run smoothly on a phone, a PC and in a browser, and to stay fair from a first short run to a very long one.",
       "project.shmup.challenge1":
-        "Porting to Emscripten/WebAssembly with unified touch and keyboard input",
+        "Porting one codebase to Android, Windows and Emscripten/WebAssembly, with unified touch and keyboard input",
       "project.shmup.challenge2":
-        "Keeping co-op stable when a ship dies mid-run, without dangling pointers",
+        "Making 2-player co-op work in every mode: one shared life bar and shared boosts, with the difficulty scaled for two ships",
       "project.shmup.challenge3":
-        "Balancing power-ups so they stay exciting without trivializing runs",
+        "Balancing 11 power-ups, upgrades and 32 bosses so runs stay exciting without becoming trivial",
       "project.shmup.built1":
-        "Infinite survival mode - solo or 2-player co-op, each with its own difficulty curve - alongside the original 90-second demo run",
+        "Three game modes: Waves (a boss every five waves), Endless and Hardcore (survival under rain and storms), plus 2-player co-op in the web version",
       "project.shmup.built2":
-        "Local 2-player co-op with independent scoring and no run-ending on a single death",
+        "32 bosses with their own behaviors - regeneration, shields, rebirth, poison, lightning, wind, rifts, decoys, eclipses and meteor showers",
       "project.shmup.built3":
-        "A power-up system (faster fire, multi-shot, shield, heal) and a full Emscripten/WebAssembly web port",
+        "11 power-ups (fire rate, multi-shot, double shot, shield, heal, coin magnet, slow-motion, bomb, damage up, ally drone, score multiplier) and the upgrades picked after each wave and boss",
       "project.shmup.built4":
-        "Engine-side additions the game needed: per-player scoring, a reusable damage-immunity flag, and safe inert-entity handling",
+        "A progression layer: ship collection, player levels and rewards",
+      "project.shmup.built5": "The release on three platforms from one C++ codebase: Android (Google Play), Windows (itch.io) and the browser (Emscripten/WebAssembly)",
+      "project.shmup.built6": "Engine-side additions the game needed: per-player scoring, a reusable damage-immunity flag, and safe inert-entity handling",
+      "project.shmup.versions.title": "Play Last Wing",
+      "project.shmup.versions.android.name": "Android",
+      "project.shmup.versions.android.price": "Free, with ads",
+      "project.shmup.versions.android.desc": "The full game, built for touch.",
+      "project.shmup.versions.android.cta": "Get it on Google Play",
+      "project.shmup.versions.pc.name": "PC",
+      "project.shmup.versions.pc.price": "€2.99",
+      "project.shmup.versions.pc.desc": "The full game on Windows, with all the progression.",
+      "project.shmup.versions.pc.cta": "Buy on itch.io",
+      "project.shmup.versions.web.name": "Web",
+      "project.shmup.versions.web.price": "Free",
+      "project.shmup.versions.web.desc": "A limited demo, right here in your browser, with 2-player co-op.",
+      "project.shmup.versions.web.cta": "Play now",
       "project.shmup.playButtonSolo": "Play Last Wing",
       "project.shmup.engineLink": "Engine project",
       "project.shmup.studioLink": "Game page",
@@ -603,7 +619,7 @@
       "home.card.engine3d.tag": "Moteur 3D",
       "home.card.engine3d.summary": "C++ · OpenGL · éclairage · chargement de modèles",
       "home.card.shmup.tag": "Shoot'em up",
-      "home.card.shmup.summary": "Solo & coop à 2 · survie infinie",
+      "home.card.shmup.summary": "3 modes de jeu · 32 boss · Android, PC et Web",
       "home.card.lifeawake.tag": "Puzzle 3D",
       "home.card.lifeawake.summary": "Aventure · portails & énigmes",
       "home.card.ue.minecraft.tag": "Prototype · Unreal Engine",
@@ -632,7 +648,7 @@
       "home.footer.about":
         "Ce portfolio met en avant les choix d'ingénierie et l'organisation des systèmes - site statique léger (HTML/CSS/JS).",
       "home.footer.version": "Portfolio v1.6",
-      "home.footer.updated": "Mis à jour - novembre 2026",
+      "home.footer.updated": "Mis à jour - décembre 2026",
 
       "home.contact.title": "Contact",
       "home.contact.name": "Nom",
@@ -858,37 +874,53 @@
       "project.engine.mobileCta": "Essayer Last Wing à la place",
 
       "project.shmup.subtitle":
-        "Un shoot-em-up vertical construit sur mon moteur C++ maison et porté jusqu'au navigateur - en solo, ou en coop à 2 joueurs.",
+        "Un shoot'em up arcade en pixel art construit sur mon moteur C++ maison, sorti sur Android, PC et navigateur à partir d'une seule base de code.",
       "project.shmup.description":
-        "Last Wing a commencé comme une simple démo de validation pour l'intégration Box2D du moteur 2D, avant de devenir un vrai jeu à part entière : co-op local à 2 joueurs, mode de survie infini avec une courbe de difficulté croissante, score individuel et global, et un système de boost équilibré au fil de plusieurs sessions de playtest. Le jeu entier compile vers WebAssembly via Emscripten et tourne donc directement dans le navigateur - avec une gestion distincte du tactile (mobile) et du clavier (PC) à partir de la même base de code C++.",
+        "Last Wing a commencé comme une simple démo de validation pour l'intégration Box2D du moteur 2D, avant de devenir un jeu complet sorti sur trois plateformes. Il propose trois modes (Vagues, Infini et Hardcore), 32 boss qui se battent chacun à leur façon, 11 bonus, des améliorations à choisir après chaque vague et chaque boss, et une collection de vaisseaux avec niveaux et récompenses. Le même code C++ tourne sur Android, Windows et, via WebAssembly, dans le navigateur - la version web étant une démo gratuite volontairement limitée, qui garde le coop à 2 joueurs.",
       "project.shmup.tech.note":
-        "Chaque système devait fonctionner à l'identique pour un ou deux vaisseaux partageant la même scène, sans supposer un joueur unique : la caméra, l'UI de vie, le score et les pickups lisent tous depuis le vaisseau qui les a déclenchés, jamais un emplacement fixe.",
+        "Chaque système devait fonctionner pour un ou deux vaisseaux partageant la même scène, sans supposer un joueur unique : en coop, la barre de vie, les pickups et les bonus sont partagés, et les PV des ennemis et des boss (ainsi que le rythme d'apparition en Hardcore) montent pour que deux vaisseaux restent mis au défi.",
       "project.shmup.decision1":
-        "La mort d'un coéquipier ne termine pas la partie en co-op - terminer dès la première mort pénaliserait le joueur survivant pour l'erreur de l'autre, surtout dans un mode pensé pour des runs de survie longues",
+        "En coop à 2 joueurs, les deux vaisseaux partagent une seule barre de vie et tous les bonus ramassés par l'un ou l'autre, et ils se traversent : seuls les ennemis font mal. Ennemis et boss deviennent plus coriaces en conséquence, pour qu'un second vaisseau ne rende pas le jeu trivial",
       "project.shmup.decision2":
         "La difficulté du mode infini devait suivre l'empilement des boost, pas seulement la compétence du joueur - les PV et la vitesse des ennemis montent sur une seconde rampe, bien plus lente que celle du taux de spawn, pensée pour contrer ce que les boost empilés permettent sur une longue run",
       "project.shmup.decision3":
         "Le sound design est parti à fond sur les bornes d'arcade 80s - des sons courts et percutants façon chiptune plutôt que quelque chose de moderne ou cinématique, pour coller au pixel art au lieu de le contredire",
+      "project.shmup.decision4": "La version web est une version de découverte gratuite, volontairement : même jeu, mais sans la progression complète (niveaux, collection de vaisseaux, récompenses), réservée à Android et PC",
       "project.shmup.workflow":
-        "Chaque nouvelle mécanique (co-op, score, pickups, boost) suivait la même boucle : implémentation → test en condition réelle via un serveur local → réajustement. Plusieurs boost ont été rééquilibrés plus d'une fois de cette façon, ajustés sur du jeu réel plutôt que sur la seule théorie.",
+        "La version navigateur est sortie en premier, en bêta, jouée et commentée par des testeurs. Leurs retours ont dicté un long chantier d'équilibrage (choix de difficulté, bonus plus lisibles, sensation de progression), et chaque nouvelle mécanique suivait la même boucle : implémentation → test en condition réelle → réajustement.",
       "project.shmup.musicCredit":
         "Toutes les musiques du jeu proviennent de Clement Panchout et de son pack <a href=\"https://clement-panchout.itch.io/yet-another-free-music-pack\" target=\"_blank\" rel=\"noopener noreferrer\">Yet Another Free Music Pack</a>.",
       "project.shmup.challengeHighlight":
-        "Faire tourner un jeu C++ rapide et piloté par la physique sans accroc dans un navigateur, et rester équilibré aussi bien sur 90 secondes que sur vingt minutes.",
+        "Faire tourner un jeu C++ rapide et piloté par la physique sans accroc sur téléphone, PC et navigateur, et rester équilibré d'une première partie courte à une très longue.",
       "project.shmup.challenge1":
-        "Portage vers Emscripten/WebAssembly avec tactile et clavier unifiés",
+        "Porter une seule base de code vers Android, Windows et Emscripten/WebAssembly, avec tactile et clavier unifiés",
       "project.shmup.challenge2":
-        "Garder le co-op stable à la mort d'un vaisseau en cours de partie, sans pointeur pendouillant",
+        "Faire fonctionner le coop à 2 joueurs dans tous les modes : une barre de vie et des bonus partagés, avec une difficulté adaptée à deux vaisseaux",
       "project.shmup.challenge3":
-        "Équilibrer les boost pour qu'ils restent excitants sans rendre la partie triviale",
+        "Équilibrer 11 bonus, les améliorations et 32 boss pour que les parties restent excitantes sans devenir triviales",
       "project.shmup.built1":
-        "Mode de survie infini - solo ou co-op à 2 joueurs, chacun avec sa propre courbe de difficulté - aux côtés du mode démo de 90 secondes d'origine",
+        "Trois modes de jeu : Vagues (un boss toutes les cinq vagues), Infini et Hardcore (survie sous la pluie et les orages), plus le coop à 2 joueurs dans la version web",
       "project.shmup.built2":
-        "Co-op local à 2 joueurs avec score individuel et pas de fin de partie sur une seule mort",
+        "32 boss aux comportements propres - régénération, boucliers, renaissance, poison, foudre, vent, failles, leurres, éclipses et pluies de météores",
       "project.shmup.built3":
-        "Un système de boost (tir rapide, tir multiple, bouclier, soin) et un portage web complet en Emscripten/WebAssembly",
+        "11 bonus (cadence de tir, tir multiple, double tir, bouclier, soin, aimant à pièces, ralenti, bombe, dégâts accrus, drone allié, multiplicateur de score) et les améliorations choisies après chaque vague et chaque boss",
       "project.shmup.built4":
-        "Ajouts côté moteur nécessaires au jeu : score par joueur, un flag d'immunité réutilisable, et une gestion sûre des entités inertes",
+        "Une couche de progression : collection de vaisseaux, niveaux du joueur et récompenses",
+      "project.shmup.built5": "La sortie sur trois plateformes à partir d'une seule base C++ : Android (Google Play), Windows (itch.io) et navigateur (Emscripten/WebAssembly)",
+      "project.shmup.built6": "Ajouts côté moteur nécessaires au jeu : score par joueur, un flag d'immunité réutilisable, et une gestion sûre des entités inertes",
+      "project.shmup.versions.title": "Jouer à Last Wing",
+      "project.shmup.versions.android.name": "Android",
+      "project.shmup.versions.android.price": "Gratuit, avec publicités",
+      "project.shmup.versions.android.desc": "Le jeu complet, pensé pour le tactile.",
+      "project.shmup.versions.android.cta": "Télécharger sur Google Play",
+      "project.shmup.versions.pc.name": "PC",
+      "project.shmup.versions.pc.price": "2,99 €",
+      "project.shmup.versions.pc.desc": "Le jeu complet sur Windows, avec toute la progression.",
+      "project.shmup.versions.pc.cta": "Acheter sur itch.io",
+      "project.shmup.versions.web.name": "Web",
+      "project.shmup.versions.web.price": "Gratuit",
+      "project.shmup.versions.web.desc": "Une démo limitée, ici dans votre navigateur, avec coop à 2 joueurs.",
+      "project.shmup.versions.web.cta": "Jouer maintenant",
       "project.shmup.playButtonSolo": "Jouer à Last Wing",
       "project.shmup.engineLink": "Projet du moteur",
       "project.shmup.studioLink": "Page du jeu",
@@ -1093,8 +1125,16 @@
       );
     });
 
+    // Google Play link(s): the store page follows the visitor's language.
+    document.querySelectorAll("a[data-store-hl]").forEach((el) => {
+      if (!el.dataset.storeBase) el.dataset.storeBase = el.getAttribute("href");
+      el.setAttribute("href", el.dataset.storeBase + "&hl=" + lang);
+    });
+
     const toggle = document.querySelector("[data-lang-toggle]");
     if (toggle) toggle.textContent = dict[lang]["nav.lang"];
+
+    document.dispatchEvent(new CustomEvent("langchange", { detail: { lang } }));
   }
 
   function init() {

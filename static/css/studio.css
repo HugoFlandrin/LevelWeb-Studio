@@ -402,16 +402,6 @@ input:not([type]), textarea {
     align-self: flex-start;
 }
 
-/* The Android card's button is the same as the others but has nothing to
-   open yet: no hand cursor, no hover lift. */
-.platform-card .play-project-button--static {
-    cursor: default;
-}
-
-.platform-card .play-project-button--static:hover {
-    transform: none;
-}
-
 /* Text pages */
 .page {
     flex: 1;

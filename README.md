@@ -15,7 +15,7 @@ Ce dépôt contient un site statique (HTML/CSS/JS, sans framework), conçu et d�
 |---|---|---|
 | **Où** | racine du dépôt | dossier `portfolio/` |
 | **Pour qui** | les joueurs | les recruteurs et les clients |
-| **Contenu** | vitrine de **Last Wing**, le premier jeu du studio : jouable dans le navigateur, liens PC (itch.io) et Android à venir, à propos, politique de confidentialité, mentions légales | mes projets personnels et académiques (moteurs C++, prototypes Unreal Engine et Unity), le détail technique de Last Wing et du moteur 2D, mes services freelance, mon profil de programmeur gameplay / moteur |
+| **Contenu** | vitrine de **Last Wing**, le premier jeu du studio : jouable dans le navigateur, liens PC (itch.io) et Android (Google Play), à propos, politique de confidentialité, mentions légales | mes projets personnels et académiques (moteurs C++, prototypes Unreal Engine et Unity), le détail technique de Last Wing et du moteur 2D, mes services freelance, mon profil de programmeur gameplay / moteur |
 | **Ton** | produit : on joue, on télécharge | technique : choix d'ingénierie, défis, stack |
 
 Les deux sites restent volontairement séparés : un joueur qui découvre le jeu ne tombe pas sur l'activité freelance, et un recruteur retrouve l'ensemble de mon travail au même endroit.

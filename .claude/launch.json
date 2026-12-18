@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [".claude/serve.py", "8973"],
+      "port": 8973
+    }
+  ]
+}

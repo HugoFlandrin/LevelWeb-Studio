@@ -25,7 +25,7 @@
       "platforms.android.name": "Android",
       "platforms.android.price": "Free, with ads",
       "platforms.android.body": "Full version for Android phones and tablets.",
-      "platforms.android.cta": "Coming soon",
+      "platforms.android.cta": "View on Google Play",
       "credits.title": "Credits",
       "credits.music": "All the music in the game comes from Clement Panchout and his <a href=\"https://clement-panchout.itch.io/yet-another-free-music-pack\" target=\"_blank\" rel=\"noopener noreferrer\">Yet Another Free Music Pack</a>.",
       "about.meta.title": "About - LevelWeb Studio",
@@ -190,7 +190,7 @@
       "platforms.android.name": "Android",
       "platforms.android.price": "Gratuit, avec publicités",
       "platforms.android.body": "Version complète pour téléphone et tablette Android.",
-      "platforms.android.cta": "Bientôt disponible",
+      "platforms.android.cta": "Voir sur Google Play",
       "credits.title": "Crédits",
       "credits.music": "Toutes les musiques du jeu proviennent de Clement Panchout et de son pack <a href=\"https://clement-panchout.itch.io/yet-another-free-music-pack\" target=\"_blank\" rel=\"noopener noreferrer\">Yet Another Free Music Pack</a>.",
       "about.meta.title": "À propos - LevelWeb Studio",
@@ -384,6 +384,12 @@
         "aria-label",
         dict[lang]?.[key] ?? dict.en[key] ?? el.getAttribute("aria-label") ?? ""
       );
+    });
+
+    // Google Play link(s): the store page follows the visitor's language.
+    document.querySelectorAll("a[data-store-hl]").forEach((el) => {
+      if (!el.dataset.storeBase) el.dataset.storeBase = el.getAttribute("href");
+      el.setAttribute("href", el.dataset.storeBase + "&hl=" + lang);
     });
 
     const toggle = document.querySelector("[data-lang-toggle]");
